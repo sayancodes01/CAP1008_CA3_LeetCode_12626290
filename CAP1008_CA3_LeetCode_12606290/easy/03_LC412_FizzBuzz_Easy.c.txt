@@ -20,5 +20,5 @@ char** fizzBuzz(int n, int* returnSize)
             sprintf(ans[i-1], "%d", i);
     }
 
-    return ans
+    return ans;
 }
